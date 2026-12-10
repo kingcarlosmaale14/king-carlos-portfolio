@@ -55,6 +55,14 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .hero-ticker { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 24px; margin-top: 38px; padding: 17px 22px; border-block: 1px solid #222; color: #656565; font-family: var(--mono); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; }
 .hero-ticker span { white-space: nowrap; }
 .section-block { padding-block: 100px; border-bottom: 1px solid var(--line); }
+.about-section > .eyebrow { margin: 0 0 14px; font-size: 9px; }
+.about-section > h2 { max-width: 980px; margin: 0; font-size: clamp(36px, 5.1vw, 62px); font-weight: 800; line-height: 1.02; letter-spacing: -.06em; }
+.about-intro { max-width: 800px; margin: 21px 0 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
+.about-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px; }
+.about-card { min-height: 150px; padding: 21px; border: 1px solid var(--line); background: rgba(13,13,13,.75); }
+.about-card > svg { color: var(--accent); }
+.about-card h3 { margin: 16px 0 0; font-size: 14px; }
+.about-card p { margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
 .section-heading { display: grid; grid-template-columns: 90px 1fr; gap: 25px; }
 .section-number { margin-top: 3px; color: #626262; font-family: var(--mono); font-size: 11px; }
 .section-heading .eyebrow { margin: 0 0 11px; font-size: 9px; }
@@ -126,6 +134,10 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
   .portrait-wrap { justify-self: center; width: min(83%, 370px); }
   .hero-ticker { grid-column: auto; justify-content: flex-start; gap: 12px 20px; margin-top: 10px; padding: 15px 5px; font-size: 8px; }
   .section-block { padding-block: 70px; }
+  .about-section > h2 { font-size: clamp(34px, 8.5vw, 46px); }
+  .about-cards { grid-template-columns: 1fr; gap: 10px; margin-top: 27px; }
+  .about-card { min-height: 0; padding: 18px; }
+  .about-card h3 { margin-top: 12px; }
   .section-heading { grid-template-columns: 38px 1fr; gap: 12px; }
   .section-heading h2 { font-size: clamp(29px, 8vw, 42px); }
   .section-intro { font-size: 13px; }

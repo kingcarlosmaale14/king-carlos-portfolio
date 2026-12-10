@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { ArrowDown, ArrowUpRight, CircuitBoard, Code2, Database, Github, Linkedin, Mail, MapPin } from "lucide-react";
 
 const projects = [
   {
@@ -139,14 +139,31 @@ export default function Portfolio() {
         </div>
       </section>
 
-      <section className="page-wrap section-block" id="about">
-        <SectionHeading index="01" eyebrow="About" title="Computer engineering in practice.">
-          <p className="section-intro">
-            I study Computer Engineering at Dr. Yanga’s Colleges, Inc. My academic projects span
-            embedded systems, acoustic sensing, AI-based image processing, medication dispensing,
-            and computer-laboratory monitoring.
-          </p>
-        </SectionHeading>
+      <section className="page-wrap section-block about-section" id="about">
+        <p className="eyebrow">01 / About</p>
+        <h2>I build things that connect the physical and digital world.</h2>
+        <p className="about-intro">
+          I am a fourth-year Computer Engineering student at Dr. Yanga’s Colleges, Inc. My academic
+          projects include embedded hardware, programming, image processing, mobile app monitoring,
+          and database systems.
+        </p>
+        <div className="about-cards">
+          <article className="about-card">
+            <CircuitBoard size={22} aria-hidden="true" />
+            <h3>Hardware</h3>
+            <p>Arduino · ESP32 · Sensors · Circuits</p>
+          </article>
+          <article className="about-card">
+            <Code2 size={22} aria-hidden="true" />
+            <h3>Software</h3>
+            <p>C/C++ · Python · Java · HTML · CSS</p>
+          </article>
+          <article className="about-card">
+            <Database size={22} aria-hidden="true" />
+            <h3>Data</h3>
+            <p>MySQL · SQLite</p>
+          </article>
+        </div>
       </section>
 
       <section className="page-wrap section-block" id="projects">
