@@ -235,7 +235,7 @@ export default function Portfolio() {
         <div className="contact-panel">
           <p className="eyebrow">06 / Contact</p>
           <h2>Get in touch.</h2>
-          <p className="contact-intro">Currently completing my OJT. For inquiries or to connect, feel free to reach me through the links below.</p>
+          <p className="contact-intro">For inquiries or to connect, feel free to reach me through the links below.</p>
           <div className="contact-links">
             <a href="mailto:kingcarlosmaale@gmail.com"><Mail size={16} aria-hidden="true" /> Email <ArrowUpRight size={14} aria-hidden="true" /></a>
             <a href="https://github.com/kingcarlosmaale14/" target="_blank" rel="noreferrer noopener"><Github size={16} aria-hidden="true" /> GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
