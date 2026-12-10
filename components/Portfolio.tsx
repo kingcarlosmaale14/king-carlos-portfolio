@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import { ArrowDown, ArrowUpRight, Github, Linkedin, Mail, MapPin } from "lucide-react";
 
@@ -88,7 +86,7 @@ function SectionHeading({
 }) {
   return (
     <div className="section-heading">
-      <p className="section-index">{index}</p>
+      <p className="section-index">{index}<span> / 06</span></p>
       <div>
         <p className="eyebrow">{eyebrow}</p>
         <h2>{title}</h2>
@@ -114,7 +112,7 @@ export default function Portfolio() {
           <a href="#contact">Contact</a>
         </nav>
         <a className="header-contact" href="mailto:kingcarlosmaale@gmail.com">
-          Get in touch <ArrowUpRight size={15} aria-hidden="true" />
+          Say hello <ArrowUpRight size={15} aria-hidden="true" />
         </a>
         <details className="mobile-nav">
           <summary aria-label="Open navigation menu"><span></span><span></span></summary>
@@ -131,15 +129,15 @@ export default function Portfolio() {
 
       <section className="hero page-wrap" id="home">
         <div className="hero-copy">
-          <p className="eyebrow hero-kicker"><span className="status-dot"></span> Computer Engineering · DYCI</p>
+          <p className="eyebrow hero-kicker"><span className="status-dot"></span> BSCpE / 04 · DYCI</p>
           <h1>King Carlos<br /><em>A. Maale</em></h1>
           <p className="hero-summary">
-            Fourth-year Bachelor of Science in Computer Engineering student with academic projects in
-            embedded systems, sensing, and software development.
+            Fourth-year Computer Engineering student working across embedded systems, sensing,
+            and software through academic projects.
           </p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#projects">Explore my projects <ArrowDown size={16} aria-hidden="true" /></a>
-            <a className="text-link" href="mailto:kingcarlosmaale@gmail.com"><Mail size={16} aria-hidden="true" /> Send an email</a>
+            <a className="button button-primary" href="#projects">View academic projects <ArrowDown size={16} aria-hidden="true" /></a>
+            <a className="text-link" href="mailto:kingcarlosmaale@gmail.com"><Mail size={16} aria-hidden="true" /> Get in touch</a>
           </div>
           <div className="hero-meta">
             <span><MapPin size={15} aria-hidden="true" /> Meycauayan, Bulacan</span>
@@ -148,6 +146,7 @@ export default function Portfolio() {
         </div>
         <div className="portrait-wrap">
           <div className="portrait-frame">
+            <div className="portrait-readout" aria-hidden="true"><span>PROFILE / 001</span><span>DYCI · 2026</span></div>
             <Image
               src="/maalepic.png"
               alt="Portrait of King Carlos A. Maale"
@@ -156,14 +155,16 @@ export default function Portfolio() {
               priority
               sizes="(max-width: 760px) 78vw, 39vw"
             />
+            <span className="frame-marker frame-marker-top" aria-hidden="true"></span>
+            <span className="frame-marker frame-marker-bottom" aria-hidden="true"></span>
           </div>
-          <p className="portrait-caption"><span>01</span> Student · Builder · Facilitator</p>
+          <p className="portrait-caption"><span>CP_01</span> Student · Builder · Facilitator</p>
         </div>
-        <div className="hero-rule" aria-hidden="true"><span></span></div>
+        <div className="hero-rule" aria-hidden="true"><span></span><span></span><span></span></div>
       </section>
 
       <section className="page-wrap section-block" id="about">
-        <SectionHeading index="01" eyebrow="A little about me" title="Curious about how systems work.">
+        <SectionHeading index="01" eyebrow="About" title="Curious about how systems work.">
           <p className="section-intro">
             I study Computer Engineering at Dr. Yanga’s Colleges, Inc. My academic work spans
             hardware and software, from rice-grain assessment research to medication dispensing and
@@ -173,17 +174,17 @@ export default function Portfolio() {
       </section>
 
       <section className="page-wrap section-block projects-section" id="projects">
-        <SectionHeading index="02" eyebrow="Academic work" title="Projects">
-          <p className="section-intro">Selected academic projects, with descriptions and tools drawn from my resume.</p>
+        <SectionHeading index="02" eyebrow="Academic work" title="Built for real-world problems.">
+          <p className="section-intro">Three academic projects, with descriptions and technologies based on my resume.</p>
         </SectionHeading>
         <div className="project-list">
           {projects.map((project) => (
             <article className="project-row" key={project.number}>
-              <p className="project-number">{project.number}</p>
+              <p className="project-number">{project.number}<span> / PRJ</span></p>
               <div className="project-main">
                 <div className="project-title-line">
                   <h3>{project.title}</h3>
-                  {project.status && <span className="project-status">{project.status}</span>}
+                  {project.status && <span className="project-status"><span></span>{project.status}</span>}
                 </div>
                 <p className="project-subtitle">{project.subtitle}</p>
                 <p className="project-description">{project.description}</p>
@@ -193,14 +194,14 @@ export default function Portfolio() {
                   </ul>
                 )}
               </div>
-              <span className="project-mark" aria-hidden="true">↗</span>
+              <span className="project-mark" aria-hidden="true">CP/{project.number}</span>
             </article>
           ))}
         </div>
       </section>
 
       <section className="page-wrap section-block" id="skills">
-        <SectionHeading index="03" eyebrow="Technical skills" title="Tools &amp; technologies">
+        <SectionHeading index="03" eyebrow="Technical skills" title="The tools in my kit.">
           <p className="section-intro">Skills listed in my resume.</p>
         </SectionHeading>
         <div className="skills-list">
@@ -217,7 +218,7 @@ export default function Portfolio() {
       </section>
 
       <section className="page-wrap section-block" id="education">
-        <SectionHeading index="04" eyebrow="Education" title="Learning in progress." />
+        <SectionHeading index="04" eyebrow="Education" title="Computer Engineering, in progress." />
         <div className="education-list">
           <article className="education-row">
             <p className="education-date">2023—present</p>
@@ -245,7 +246,7 @@ export default function Portfolio() {
       </section>
 
       <section className="page-wrap section-block" id="activities">
-        <SectionHeading index="05" eyebrow="Activities &amp; training" title="Learning with others.">
+        <SectionHeading index="05" eyebrow="Activities &amp; training" title="Learning by building together.">
           <p className="section-intro">Student involvement, workshop facilitation, and training from my resume.</p>
         </SectionHeading>
         <div className="activity-column">
@@ -290,7 +291,7 @@ export default function Portfolio() {
 
       <footer className="page-wrap site-footer">
         <a className="wordmark" href="#home">KC<span>.</span></a>
-        <p>King Carlos A. Maale · Portfolio</p>
+        <p>King Carlos A. Maale · BSCpE</p>
         <a href="#home">Back to top ↑</a>
       </footer>
     </main>
