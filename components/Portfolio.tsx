@@ -233,11 +233,13 @@ export default function Portfolio() {
 
       <section className="page-wrap contact-section" id="contact">
         <div className="contact-panel">
-          <div><p className="eyebrow">06 / Contact</p><h2>Get in touch.</h2></div>
+          <p className="eyebrow">06 / Contact</p>
+          <h2>Let’s build something useful.</h2>
+          <p className="contact-intro">Interested in collaborating, discussing a project, or connecting? Reach out through the links below.</p>
           <div className="contact-links">
-            <a href="mailto:kingcarlosmaale@gmail.com"><Mail size={17} aria-hidden="true" /> Email <ArrowUpRight size={15} aria-hidden="true" /></a>
-            <a href="https://www.linkedin.com/in/kingcarlosmaale/" target="_blank" rel="noreferrer noopener"><Linkedin size={17} aria-hidden="true" /> LinkedIn <ArrowUpRight size={15} aria-hidden="true" /></a>
-            <a href="https://github.com/kingcarlosmaale14/" target="_blank" rel="noreferrer noopener"><Github size={17} aria-hidden="true" /> GitHub <ArrowUpRight size={15} aria-hidden="true" /></a>
+            <a href="mailto:kingcarlosmaale@gmail.com"><Mail size={16} aria-hidden="true" /> Get in touch <ArrowUpRight size={14} aria-hidden="true" /></a>
+            <a href="https://github.com/kingcarlosmaale14/" target="_blank" rel="noreferrer noopener"><Github size={16} aria-hidden="true" /> GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
+            <a href="https://www.linkedin.com/in/kingcarlosmaale/" target="_blank" rel="noreferrer noopener"><Linkedin size={16} aria-hidden="true" /> LinkedIn <ArrowUpRight size={14} aria-hidden="true" /></a>
           </div>
         </div>
       </section>

@@ -72,11 +72,11 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; padding: 0; margin: 15px 0 0; list-style: none; }
 .tag-list li { padding: 6px 9px; border: 1px solid #2a2a2a; color: #aaa; background: #0d0d0d; font-family: var(--mono); font-size: 9px; }
 
-.skills-list { margin: 40px 0 0 115px; border: 1px solid var(--line); background: var(--line); display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; }
-.skill-row { min-height: 108px; padding: 21px; background: var(--panel); }
+.skills-list { margin: 40px 0 0 115px; border-top: 1px solid var(--line); }
+.skill-row { min-height: 0; display: grid; grid-template-columns: 45px minmax(170px, .65fr) 1fr; gap: 16px; align-items: start; padding: 21px 0; border-bottom: 1px solid var(--line); background: transparent; }
 .skill-number { color: var(--accent); font-family: var(--mono); font-size: 9px; }
-.skill-row h3 { margin: 12px 0 0; font-size: 13px; }
-.skill-row p { margin: 8px 0 0; color: var(--muted); font-family: var(--mono); font-size: 10px; line-height: 1.8; }
+.skill-row h3 { margin: 0; font-size: 13px; }
+.skill-row p { margin: 0; color: var(--muted); font-family: var(--mono); font-size: 10px; line-height: 1.8; }
 
 .education-list, .activity-column { margin: 40px 0 0 115px; }
 .education-row, .activity-row { display: grid; grid-template-columns: 145px 1fr; gap: 22px; padding: 23px 0; border-top: 1px solid var(--line); }
@@ -88,12 +88,14 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .training-details li + li { margin-top: 5px; }
 
 .contact-section { padding-block: 75px 45px; }
-.contact-panel { display: grid; grid-template-columns: 1fr minmax(260px, .65fr); gap: 45px; align-items: end; padding: 34px; border: 1px solid var(--line); background: rgba(13,13,13,.9); }
-.contact-panel h2 { margin: 10px 0 0; font-size: clamp(38px, 5vw, 58px); font-weight: 900; letter-spacing: -.06em; }
-.contact-links { display: grid; }
-.contact-links a { display: flex; align-items: center; gap: 10px; padding: 13px 0; border-top: 1px solid var(--line); color: #dedede; font-family: var(--mono); font-size: 10px; overflow-wrap: anywhere; }
-.contact-links a svg:first-child { color: var(--accent); }
-.contact-links a svg:last-child { margin-left: auto; color: #777; flex: 0 0 auto; }
+.contact-panel { padding: 48px 56px; border: 1px solid var(--line); background: rgba(10,10,10,.9); }
+.contact-panel h2 { max-width: 760px; margin: 22px 0 0; font-size: clamp(42px, 6vw, 60px); font-weight: 900; line-height: 1; letter-spacing: -.06em; }
+.contact-intro { max-width: 610px; margin: 18px 0 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.contact-links a { min-height: 46px; display: inline-flex; align-items: center; gap: 9px; padding: 0 15px; border: 1px solid #343434; color: #dedede; font-family: var(--sans); font-size: 11px; transition: border-color .16s ease, background .16s ease; }
+.contact-links a:hover { border-color: #777; background: #111; }
+.contact-links a svg:first-child { color: #ddd; }
+.contact-links a svg:last-child { color: var(--accent); }
 .site-footer { min-height: 75px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 16px; color: #6c6c6c; font-family: var(--mono); font-size: 9px; }
 .site-footer p { margin: 0; }
 .site-footer > a:last-child { color: #929292; }
@@ -133,11 +135,12 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
   .project-subtitle { font-size: 10px; }
   .project-description { font-size: 12px; }
   .skills-list { grid-template-columns: 1fr; }
-  .skill-row { min-height: 0; padding: 17px; }
+  .skill-row { min-height: 0; grid-template-columns: 25px 1fr; gap: 8px 11px; padding: 17px 0; }
+  .skill-row h3, .skill-row p { grid-column: 2; }
   .education-row, .activity-row { grid-template-columns: 1fr; gap: 8px; padding-block: 19px; }
   .education-date, .activity-date { margin-top: 0; }
   .contact-section { padding-block: 50px 30px; }
-  .contact-panel { grid-template-columns: 1fr; gap: 25px; padding: 24px 19px; }
+  .contact-panel { padding: 27px 22px; }
   .contact-panel h2 { font-size: 43px; }
   .site-footer { flex-wrap: wrap; font-size: 8px; }
 }
