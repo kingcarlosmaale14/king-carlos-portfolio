@@ -70,7 +70,7 @@ const training = [
   },
 ];
 
-const tickerItems = ["C/C++", "Python", "Java", "Arduino", "ESP32", "MySQL", "SQLite", "BSCpE"];
+const tickerItems = ["C/C++", "Python", "Java", "Arduino", "ESP32", "MySQL", "SQLite"];
 
 function SectionHeading({
   index,
@@ -117,7 +117,6 @@ export default function Portfolio() {
 
       <section className="hero page-wrap" id="home">
         <div className="hero-copy">
-          <p className="eyebrow hero-kicker"><span className="status-dot"></span> BSCpE · 4th year · DYCI</p>
           <h1>King Carlos<br /><em>A. Maale</em></h1>
           <p className="hero-summary">Bachelor of Science in Computer Engineering student at Dr. Yanga’s Colleges, Inc.</p>
           <div className="hero-actions">
@@ -126,7 +125,6 @@ export default function Portfolio() {
           </div>
           <div className="hero-meta">
             <span><MapPin size={15} aria-hidden="true" /> Meycauayan City, Bulacan</span>
-            <span>2023 — Present</span>
           </div>
         </div>
 
@@ -134,7 +132,6 @@ export default function Portfolio() {
           <div className="portrait-frame">
             <Image src="/maalepic.png" alt="Portrait of King Carlos A. Maale" width={1293} height={1216} priority sizes="(max-width: 760px) 82vw, 38vw" />
           </div>
-          <p className="portrait-caption"><span>DYCI / BSCpE</span> Arduino workshop facilitator</p>
         </div>
 
         <div className="hero-ticker" aria-label="Technical skills">
